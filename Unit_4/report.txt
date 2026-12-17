@@ -1,0 +1,13 @@
+LOG ANALYSIS REPORT
+Lines: 25
+Words: 155
+Characters: 1280
+INFO: 15
+WARNING: 5
+ERROR: 5
+Top 5 words (alphabetic tokens):
+info: 15
+server: 10
+completed: 10
+database: 10
+connection: 10
